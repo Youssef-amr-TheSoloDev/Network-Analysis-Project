@@ -21,6 +21,8 @@
 ---
 
 ## Table of Contents
+<details>
+  <summary>Click to expand</summary>
 
 - [Network Analysis Project](#network-analysis-project)
   - [Table of Contents](#table-of-contents)
@@ -44,6 +46,7 @@
   - [Contributing](#contributing)
   - [License](#license)
   - [Author](#author)
+</details>
 
 ---
 
