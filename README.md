@@ -110,10 +110,10 @@ Full evaluation: [`reports/Section_Eight_Evaluation.md`](reports/Section_Eight_E
 
 ## Final Report
 The comprehensive project report, including detailed code explanations, step-by-step screenshots, and full mathematical justifications, can be found here:
-**[Project Report_[Dataset Name].pdf](reports/Project%20Report_[Dataset Name].pdf)**
+[Project Report](./reports/Project.Report.+.Twitch.Social.Networks.pdf)
 
 ---
 
 ## Author
 * **Name:** `Youssef Amr | the solo dev`
-* **Group:** `Fadynaaim15, Abdulluh11235, fadymelad-12, ZeeeeCS, Abdallah-M-Rashad, mandoghazal, ezz-eldin-emad, Adel-Maher`
+* **Group:** `Fadynaaim15, Abdulluh11235, fadymelad-12, ZeeeeCS, Abdallah-M-Rashad, mandoghazal, ezz-eldin-emad, Adel-Maher, TLMostafa1650`
